@@ -43,6 +43,8 @@
         <ProjectReference Include="..\..\src\Juice.Storage.Local.Linux\Juice.Storage.Local.Linux.csproj" />
         <ProjectReference Include="..\..\src\Juice.Storage.Local.Windows\Juice.Storage.Local.Windows.csproj" />
         <ProjectReference Include="..\..\src\Juice.Storage\Juice.Storage.csproj" />
+        <ProjectReference Include="..\..\src\Juice.Storage.S3\Juice.Storage.S3.csproj" />
+        <ProjectReference Include="..\..\src\Juice.Storage.Azure\Juice.Storage.Azure.csproj" />
     </ItemGroup>
 
     <ItemGroup>
