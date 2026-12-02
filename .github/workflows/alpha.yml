@@ -11,7 +11,7 @@ on:
 
 jobs:
   build:
-    uses: creatorflow-io/shared-workflows/.github/workflows/shared-pack.yml@master
+    uses: PavellisLabs/shared-workflows/.github/workflows/shared-pack.yml@master
     with:
        Stage: alpha
     secrets: inherit
