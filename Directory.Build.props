@@ -29,7 +29,7 @@
     <XUnitRunnerVersion>3.*</XUnitRunnerVersion>
     <TestSdk>17.13.*</TestSdk>
     <JuiceRefSuffix Condition="'$(JuiceRefSuffix)' == '' And '$(CI)' == ''">-alpha.*</JuiceRefSuffix>
-    <JuiceVersion>10.1.*$(JuiceRefSuffix)</JuiceVersion>
+    <JuiceVersion>10.15.*$(JuiceRefSuffix)</JuiceVersion>
     <JuiceMeasurement>10.1.*$(JuiceRefSuffix)</JuiceMeasurement>
   </PropertyGroup>
 
